@@ -59,9 +59,9 @@
 
 <br>
 
-- **[EXAONE 모델 경량화](https://github.com/sonyoona)** — LG Aimers 8기. W4A16 + Calibration 1024 조합으로 Score 0.461 → 0.596 (약 29.2% 개선), 제한된 GPU(L4, 22.4GB)에서 OOM 구간 대응
+- **EXAONE 모델 경량화** — LG Aimers 8기. W4A16 + Calibration 1024 조합으로 Score 0.461 → 0.596 (약 29.2% 개선), 제한된 GPU(L4, 22.4GB)에서 OOM 구간 대응
 - **[범죄율 예측 모델](https://github.com/sonyoona/crime_prediction_model)** — PyTorch 회귀 모델 직접 설계·학습, 편의점 수 증감에 따른 지역별 범죄율 변화 예측
-- **기상 데이터 × 지하철 혼잡도 예측** — 기상청 날씨 빅데이터 콘테스트. 파생변수 설계로 RandomForest 성능 개선
+- **[기상 데이터 × 지하철 혼잡도 예측](https://drive.google.com/file/d/1TS_kOaQjFSoxzPemKBvRMiwpguttvoAk/view?usp=drive_link)** — 기상청 날씨 빅데이터 콘테스트. 파생변수 설계로 RandomForest 성능 개선
 
 </details>
 
@@ -76,4 +76,4 @@
 
 ### 📮 연락처
 
-[![Email](https://img.shields.io/badge/sonyoo0526@naver.com-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:sonyoo0526@naver.com)
+📧 sonyoo0526@naver.com
