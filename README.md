@@ -77,3 +77,5 @@
 ### 📮 연락처
 
 📧 sonyoo0526@naver.com
+
+📁 [포트폴리오 · 프로젝트 자료 모음 (Google Drive)](https://drive.google.com/drive/folders/1QWvoTMz8WkzBLmoSBYnC9QliGyqMY1QE?usp=drive_link)
