@@ -49,7 +49,7 @@
 
 | 프로젝트 | 한 줄 소개 | 남긴 것 | 스택 |
 |---|---|---|---|
-| **[QA Automation Test](https://github.com/sonyoona/QA_automation_test)** | 관리자 시스템 UI 회귀 테스트 자동화 (인턴 실무) | OTP 세션을 저장·재사용해 **로그인 1회로 전체 테스트 반복 실행**, 회귀 TC 6건 자동화 | Python, Playwright, pytest |
+| **[QA Automation Test](https://github.com/sonyoona/QA_automation_test)** | 관리자 시스템 UI 회귀 테스트 자동화 (인턴 실무) | OTP 세션을 저장·재사용해 **로그인 1회로 전체 테스트 반복 실행**, 수동 회귀 TC 28건 전환 + 신규 7건, **총 35건 자동화** | Python, Playwright, pytest |
 | **[Reliable UDP File Transfer](https://github.com/sonyoona/Reliable-UDP-File-Transfer)** | UDP 위에 신뢰성 전송 프로토콜 직접 설계·구현 | Go-Back-N 적용으로 **처리량 5.83 → 29.74 MB/s (약 5배)**, 전송 시간 1.635초 → 0.338초 | C, Socket, Linux |
 | **[AIssue](https://github.com/sonyoona/Hana_Bridge_Project)** | AI 기반 코드·에러 해결 커뮤니티 (졸업작품) | 모니터링으로 **응답 지연 구간(초당 20건 시 평균 45.9초)** 규명 후 서비스 분리 개선안 제안 · 교내 경진대회 **은상(3위)** | Spring Boot, React, MySQL, Redis, Docker |
 | **[EmoLetter](https://github.com/sonyoona/EmoLetterProject)** | 감정 달력 + 미래의 나에게 보내는 타임캡슐 편지 | FE·BE 전 구간 직접 구현, 설계 의도까지 담은 **개발 문서 작성** | React 19, Spring Boot, JWT, MySQL, Redis |
